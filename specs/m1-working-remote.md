@@ -1,6 +1,6 @@
 # M1: Working remote on this PC
 
-**Status:** In progress
+**Status:** Done — merged into `main` and running on the home lab (M2). The open "pair through the web UI" item now belongs to M2.
 **Outcome:** From the phone on home Wi-Fi, open the web remote served by this PC, pair with Bedroom, and control it with presses that feel instant.
 
 **In scope:** a Python backend replacing the NestJS one, frontend changes to use it, and running both natively on this PC (no Docker needed).
@@ -142,7 +142,7 @@ All configuration comes from environment variables. Nothing is hardcoded.
 - [x] One command that starts both locally: `make run` at the repo root
 - [x] Open this PC's firewall for the phone (ufw blocks incoming connections by default)
 - [x] Test from the phone over Wi-Fi at `http://<laptop-ip>:8080`. Works, and presses feel instant.
-- [ ] Merge into `main` through a PR
+- [x] Merge into `main` through a PR
 
 ## Acceptance criteria
 
