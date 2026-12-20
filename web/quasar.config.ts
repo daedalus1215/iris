@@ -2,7 +2,7 @@
 // https://v2.quasar.dev/quasar-cli-vite/quasar-config-file
 
 // @ts-expect-error Quasar's #q-app alias is resolved at runtime
-import { defineConfig } from '#q-app/wrappers'
+import { defineConfig } from '#q-app'
 
 export default defineConfig((/* ctx */) => {
   return {

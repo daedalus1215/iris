@@ -1,5 +1,5 @@
 import { onBeforeUnmount, ref, watch, type Ref } from 'vue'
-import { keyboardUrl, type KeyboardState } from 'src/api'
+import { keyboardUrl, type KeyboardState } from '@/api'
 
 // After a drop, wait 1 s, then twice as long each time, up to 30 s.
 const RETRY_MIN_MS = 1000
