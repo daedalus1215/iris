@@ -1,6 +1,6 @@
 # M2: Home-lab deploy (dev + prod)
 
-**Status:** In progress: dev and prod live (`2651f83`) and reachable from the phone; prod is paired with both Apple TVs, dev only with Living Room
+**Status:** In progress: dev and prod live (`37aa9f4`) and reachable from the phone; prod is paired with both Apple TVs, dev only with Living Room
 **Depends on:** M1 backend
 **Outcome:** Iris runs on the home lab's Docker hosts as a dev and a prod environment, at `iris.dev.lan` and `iris.lan`. It's deployed the same way as the lab's other apps.
 
@@ -73,7 +73,7 @@ Phones can't resolve `.lan` names, and the router is staying as it is. So the `w
 
 - [ ] `iris.dev.lan` and `iris.lan` serve the web remote, and both list Bedroom and Living Room.
 - [ ] Each environment is paired with both Apple TVs and controls them.
-- [ ] prod2 runs the exact image tag that dev tested (promoted, not rebuilt).
+- [x] prod2 runs the exact image tag that dev tested (promoted, not rebuilt).
 - [ ] Prod comes back on its own after a host reboot and keeps its pairings.
 - [ ] The phone reaches prod from both the browser and the Android app (the direct port).
 - [ ] Rolling back prod takes one command: set `IRIS_TAG` back and ship again.

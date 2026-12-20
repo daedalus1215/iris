@@ -2,6 +2,25 @@
 
 Newest first. Add one entry per working session.
 
+## 2026-12-19 (deploy: dev and prod2 on the security bumps)
+
+**Done**
+- PR #10 (the security bumps) is merged. Shipped `main` (`37aa9f4`) to dev with `./compose/ship.sh iris dev`: images built on `docker-dev`, pushed to `registry.lan`, both containers healthy. This is also the first ship since PR #9: dev and prod2 had been running `fc51edc` (PR #8) since October, so the shade-controls work ships with it.
+- Promoted the same image to prod2 (`./compose/ship.sh iris prod2`), nothing rebuilt. Both healthy.
+- Checked both through nginx on `:8080`, the phones' path: health OK on each. Prod lists Bedroom and Living Room, both paired over Companion and AirPlay. Dev lists Living Room paired, Bedroom still unpaired. No commands were sent to the TVs.
+- Android: triggered the `android.yml` workflow on `main` (`workflow_dispatch`); it ran the core tests, built both APKs and republished the `android-dev` pre-release from `37aa9f4`. The app code hasn't changed since PR #9, so this is the same app as the October build, on the current `main`.
+- Specs: M1 marked done (its last open task, the merge, happened in October); M2's status now names `37aa9f4`, and its "promoted, not rebuilt" acceptance criterion is ticked.
+- Home-lab commit `deploy(iris): 37aa9f4 to dev+prod2`, not pushed. The repo also carries two older unpushed deploy commits and an uncommitted `INVENTORY.md` change (the andromeda box) from another session; I left those alone.
+
+**Next**
+- You: on the phone, install the APKs from the [android-dev pre-release](https://github.com/daedalus1215/iris/releases/tag/android-dev) — same app code as the October build, so nothing new to try, but it's the current `main`.
+- You: try the web remote and the app against a TV. The app-vite 3 upgrade (PR #10) was checked in headless Chromium only, not against a real TV.
+- You: pair Bedroom on dev (one Companion PIN); it's the only unpaired environment device left.
+- You: push the home-lab commits.
+
+**Blockers**
+- None.
+
 ## 2026-12-19 (security bumps)
 
 **Done**
