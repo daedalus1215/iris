@@ -29,7 +29,7 @@
 
 <script setup lang="ts">
 import { onBeforeUnmount, ref } from 'vue'
-import type { TouchPhase } from 'src/api'
+import type { TouchPhase } from '@/api'
 
 const props = defineProps<{ disabled: boolean }>()
 const emit = defineEmits<{

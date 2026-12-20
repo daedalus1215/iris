@@ -1,5 +1,5 @@
 import { onBeforeUnmount } from 'vue'
-import { touchpadUrl, type TouchPhase } from 'src/api'
+import { touchpadUrl, type TouchPhase } from '@/api'
 
 interface Socket {
   ws: WebSocket
