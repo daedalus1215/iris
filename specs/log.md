@@ -2,6 +2,24 @@
 
 Newest first. Add one entry per working session.
 
+## 2026-12-19 (security bumps)
+
+**Done**
+- You asked to check for new security advisories. Dependabot alerts are off on the repo, so I audited locally, on branch `security-bumps`:
+  - Backend (`pip-audit` over the uv lock): 21 advisories in aiohttp, certifi and opentelemetry-api. Bumped them to 3.14.5, 2026.11.20 and 1.46.2. Now none. 43 tests pass, ruff clean.
+  - Web (`npm audit`): 44 advisories (5 critical, 26 high). `npm audit fix` brought it to 13. The rest, including a critical in Vite 6.1.1, came from `@quasar/app-vite` 2 pinning old tooling, so it's upgraded to 3.10.4, with vue-router 5, vue-tsc 3 and vite-plugin-checker 1. Now 0.
+  - The app-vite 3 migration: `#q-app/wrappers` → `#q-app`, `process.env` → `import.meta.env.QUASAR_*` in the router, `src/`, `layouts/` and `pages/` imports → `@/`, and the old `NodeJS.ProcessEnv` typings replaced by a root `env.d.ts`.
+  - TypeScript went from 5.5 to 5.9, because the new `@vitejs/plugin-vue` types don't parse on 5.5. `engines` now says Node 22.22+, as app-vite 3 requires; the web Dockerfile already uses Node 24.
+  - The web build, type-check and lint pass. Served by the backend, the page renders in headless Chromium with its buttons. Not yet tried against a TV.
+- The Android app's Gradle dependencies weren't audited: there's no lockfile-based scanner set up for them.
+
+**Next**
+- You: try the web remote against a TV (`make run`), then merge the `security-bumps` PR.
+- Consider turning on Dependabot alerts (and maybe security updates) in the repo settings, so these show up on their own. Android would get covered there too.
+
+**Blockers**
+- None.
+
 ## 2026-10-11 (media controls, remote over the lock screen)
 
 **Done**
