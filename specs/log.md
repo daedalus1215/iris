@@ -12,9 +12,10 @@ Newest first. Add one entry per working session.
   - Android: replaced the launcher icon — adaptive icon (vector foreground = the mark, background = the app's navy gradient) plus legacy webp at all five densities; the round variant is a circular crop.
   - README: the tile logo at the top.
 - Verified: every variant rendered and checked (rsvg-convert + pixel sampling); the bold mark checked at 16 and 32 px. The Android vectors and the APK weren't built here — per D10 the APK builds in CI, so the icon change ships with the next `android.yml` run.
+- Committed on `brand-click-eye` and opened [PR #12](https://github.com/daedalus1215/iris/pull/12) for review.
 
 **Next**
-- Commit on a feature branch and open a PR (brand files, web and Android icons, README, specs).
+- You: review and merge PR #12.
 - Optional: use the mark in the web UI (app bar / pairing dialog) — not done, out of scope for the logo pass.
 
 **Blockers**
