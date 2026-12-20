@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a1a2e"/>
+      <stop offset="1" stop-color="#16213e"/>
+    </linearGradient>
+    <linearGradient id="petalA" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <linearGradient id="petalB" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#5b21b6"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)"/>
+  <!-- six petals -->
+  <g>
+    <path d="M256 256 C204 216 204 120 256 56 C308 120 308 216 256 256 Z" fill="url(#petalA)"/>
+    <path d="M256 256 C204 216 204 120 256 56 C308 120 308 216 256 256 Z" fill="url(#petalB)" transform="rotate(60 256 256)"/>
+    <path d="M256 256 C204 216 204 120 256 56 C308 120 308 216 256 256 Z" fill="url(#petalA)" transform="rotate(120 256 256)"/>
+    <path d="M256 256 C204 216 204 120 256 56 C308 120 308 216 256 256 Z" fill="url(#petalB)" transform="rotate(180 256 256)"/>
+    <path d="M256 256 C204 216 204 120 256 56 C308 120 308 216 256 256 Z" fill="url(#petalA)" transform="rotate(240 256 256)"/>
+    <path d="M256 256 C204 216 204 120 256 56 C308 120 308 216 256 256 Z" fill="url(#petalB)" transform="rotate(300 256 256)"/>
+  </g>
+  <!-- center with play -->
+  <circle cx="256" cy="256" r="48" fill="#12101f"/>
+  <path d="M240 228 L240 284 L288 256 Z" fill="#f5f6fa"/>
+</svg>

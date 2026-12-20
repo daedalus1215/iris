@@ -2,6 +2,24 @@
 
 Newest first. Add one entry per working session.
 
+## 2026-12-19 (brand: the click-eye logo)
+
+**Done**
+- Designed the logo (D24): three concepts in `brand/`, you picked the "click eye" — an eye whose iris is the remote's clickpad.
+- Brand set in `brand/`: `iris-logo.svg` (color), `iris-logo-white.svg` / `iris-logo-dark.svg` (mono), `iris-logo-tile.svg` (for light backgrounds), `iris-mark-bold.svg` (simplified for 16–32 px), `iris-lockup.svg` (wordmark drawn as stroke paths — no font dependency).
+- Wired in:
+  - Web: replaced the favicons in `web/public/` (the bold mark at 16–128 px, plus a multi-resolution `favicon.ico`).
+  - Android: replaced the launcher icon — adaptive icon (vector foreground = the mark, background = the app's navy gradient) plus legacy webp at all five densities; the round variant is a circular crop.
+  - README: the tile logo at the top.
+- Verified: every variant rendered and checked (rsvg-convert + pixel sampling); the bold mark checked at 16 and 32 px. The Android vectors and the APK weren't built here — per D10 the APK builds in CI, so the icon change ships with the next `android.yml` run.
+
+**Next**
+- Commit on a feature branch and open a PR (brand files, web and Android icons, README, specs).
+- Optional: use the mark in the web UI (app bar / pairing dialog) — not done, out of scope for the logo pass.
+
+**Blockers**
+- None.
+
 ## 2026-12-19 (deploy: dev and prod2 on the security bumps)
 
 **Done**
