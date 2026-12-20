@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="brand/iris-logo-tile.svg" alt="Iris" width="96">
+</p>
+
 # iris
 
 Apple TV remote for Android: a backend that controls the Apple TV, a web remote, and a native Android app.

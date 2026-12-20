@@ -249,3 +249,15 @@ Newest at the bottom. A status is **Accepted** (agreed with you), **Proposed** (
 - **Why:** you wanted to reach the remote by swiping down, and the media controls (D22) didn't show up on your phone. This gives you the whole remote rather than five buttons, and doesn't depend on Android's media card.
 - **Side effect:** if the phone locks while the remote is open, waking it shows the remote again rather than the lock screen. Back or Home goes to the lock screen.
 - **Why the manifest, not `setShowWhenLocked()` at run time:** System UI decides whether a tile's or a notification's activity needs the unlock by reading the manifest.
+
+### D24: The logo is the "click eye"
+
+- **Date:** 2026-12-19
+- **Status:** Accepted
+- **Decision:**
+  - The mark is an eye whose iris is the remote's clickpad: an almond outline, a ring, and a violet select button. Violet `#8b5cf6 → #6d28d9` on the app's navy.
+  - The brand set lives in `brand/`: full color, mono white and dark, a tile for light backgrounds, a bold simplified mark for favicon sizes, and a wordmark lockup. The two runner-up concepts (iris flower, aperture) stay in `brand/` for reference.
+- **Why:** the name is the product in one word, and this is the only concept that fuses both sides — an eye (Iris) you steer like a remote. The clickpad ring is a detail no TV-remote logo has. You chose it from the three concepts on 2026-12-19.
+- **Consequences:**
+  - Wired in: the web favicons (`web/public/`), the Android launcher icon (adaptive vector foreground and background, plus legacy webp at all five densities), and the README.
+  - The wordmark letters are stroke-drawn paths, so the lockup renders without any font installed.
